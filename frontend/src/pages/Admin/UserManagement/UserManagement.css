@@ -1,0 +1,281 @@
+.user-management {
+    padding: 20px;
+  }
+  
+  .manager-header {
+    margin-bottom: 30px;
+  }
+  
+  .manager-header h2 {
+    color: var(--text-primary);
+    margin-bottom: 8px;
+  }
+  
+  .manager-header p {
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  
+  .user-actions {
+    margin-bottom: 24px;
+  }
+  
+  .btn-primary {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+  }
+  
+  .btn-primary:hover {
+    background: var(--primary-hover);
+  }
+  
+  .create-user-form {
+    background: var(--bg-primary);
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 30px;
+  }
+  
+  .create-user-form h3 {
+    margin-bottom: 20px;
+    color: var(--text-primary);
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .form-actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+  }
+  
+  .form-actions button[type="submit"] {
+    background: var(--primary);
+    color: white;
+  }
+  
+  .form-actions button[type="submit"]:hover {
+    background: var(--primary-hover);
+  }
+  
+  .form-actions button[type="button"] {
+    background: var(--bg-accent);
+    color: var(--text-primary);
+  }
+  
+  .form-actions button[type="button"]:hover {
+    background: var(--border-color);
+  }
+  
+  .users-list h3 {
+    margin-bottom: 16px;
+    color: var(--text-primary);
+  }
+  
+  .empty-state {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-secondary);
+    background: var(--bg-primary);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+  }
+  
+  .users-grid {
+    display: grid;
+    gap: 16px;
+  }
+  
+  .user-card {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  
+  .user-info {
+    flex: 1;
+  }
+  
+  .user-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  
+  .user-header h4 {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 1.1rem;
+  }
+  
+  .super-admin-badge {
+    background: #ff6b6b;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+  
+  .pending-badge {
+    background: #fbbf24;
+    color: #78350f;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+  
+  .user-details {
+    margin-bottom: 12px;
+  }
+  
+  .user-details p {
+    margin: 4px 0;
+    color: var(--text-primary);
+    font-size: 14px;
+  }
+  
+  .status {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  
+  .status.active {
+    background: #10b981;
+    color: white;
+  }
+  
+  .status.inactive {
+    background: #6b7280;
+    color: white;
+  }
+  
+  .password-status {
+    margin-top: 12px;
+  }
+  
+  .status-warning {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    border-left: 3px solid #f59e0b;
+  }
+  
+  .user-actions {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .btn-secondary {
+    background: var(--bg-accent);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background-color 0.2s;
+  }
+  
+  .btn-secondary:hover:not(:disabled) {
+    background: var(--border-color);
+  }
+  
+  .btn-delete {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background-color 0.2s;
+  }
+  
+  .btn-delete:hover:not(:disabled) {
+    background: #b91c1c;
+  }
+  
+  .btn-secondary:disabled,
+  .btn-delete:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  .loading {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-secondary);
+  }
+  
+  @media (max-width: 768px) {
+    .user-management {
+      padding: 16px;
+    }
+    
+    .form-row {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    
+    .user-card {
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .user-actions {
+      align-self: stretch;
+      justify-content: flex-end;
+    }
+    
+    .user-actions button {
+      flex: 1;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .create-user-form {
+      padding: 20px;
+    }
+    
+    .form-actions {
+      flex-direction: column;
+    }
+    
+    .user-actions {
+      flex-direction: column;
+    }
+  }

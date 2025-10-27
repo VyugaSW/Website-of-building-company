@@ -1,0 +1,290 @@
+/* components/ServiceModal/ServiceModal.css */
+.service-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    padding: var(--spacing-lg);
+    backdrop-filter: blur(8px);
+    animation: overlayFadeIn 0.3s ease-out;
+    overflow: hidden;
+  }
+  
+  .service-modal-content {
+    background: var(--bg-primary);
+    border-radius: var(--border-radius-lg);
+    max-width: 800px;
+    width: 100%;
+    max-height: 90vh;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-color);
+    animation: modalSlideIn 0.3s ease-out;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  
+  .service-modal-header {
+    position: sticky;
+    top: 0;
+    background: var(--bg-primary);
+    padding: var(--spacing-lg);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: flex-end;
+    z-index: 10;
+    flex-shrink: 0;
+  }
+  
+  .close-btn {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text-secondary);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    font-weight: 300;
+  }
+  
+  .close-btn:hover {
+    background: var(--danger);
+    color: white;
+    border-color: var(--danger);
+    transform: rotate(90deg);
+  }
+  
+  .service-modal-body {
+    padding: var(--spacing-xl);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+    gap: var(--spacing-lg);
+  }
+  
+  .modal-service-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    margin: 0 auto;
+  }
+  
+  .modal-meta {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .modal-category {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    background: var(--bg-secondary);
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--border-radius);
+  }
+  
+  .service-modal-body h1 {
+    color: var(--text-primary);
+    margin: 0;
+    font-size: 2.5rem;
+    line-height: 1.3;
+    font-weight: 700;
+    text-align: center;
+    width: 100%;
+    padding: 0;
+  }
+  
+  .modal-description {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    font-size: var(--font-size-lg);
+    width: 100%;
+    text-align: left;
+    overflow: visible;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  
+  .modal-description p {
+    margin-bottom: var(--spacing-lg);
+    text-align: left;
+    width: 100%;
+    padding: 0;
+    word-wrap: break-word;
+  }
+  
+  .modal-features,
+  .modal-benefits {
+    background: var(--bg-secondary);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+    margin-top: var(--spacing-md);
+  }
+  
+  .modal-features h3,
+  .modal-benefits h3 {
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-md);
+    font-size: var(--font-size-lg);
+  }
+  
+  .modal-features ul,
+  .modal-benefits ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .modal-features li,
+  .modal-benefits li {
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-sm);
+    padding-left: var(--spacing-lg);
+    position: relative;
+    line-height: 1.6;
+  }
+  
+  .modal-features li:before {
+    content: '?';
+    position: absolute;
+    left: 0;
+    color: var(--success);
+    font-weight: bold;
+  }
+  
+  .modal-benefits li:before {
+    content: '?';
+    position: absolute;
+    left: 0;
+    color: var(--warning);
+    font-weight: bold;
+  }
+  
+  .modal-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-xl);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--border-color);
+  }
+  
+  .modal-contact-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    flex: 2;
+  }
+  
+  .modal-contact-btn:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+  }
+  
+  .modal-close-btn {
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    flex: 1;
+  }
+  
+  .modal-close-btn:hover {
+    background: var(--bg-accent);
+    color: var(--text-primary);
+  }
+  
+  /* Анимации */
+  @keyframes overlayFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes modalSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-50px) scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+  
+  /* Адаптивность */
+  @media (max-width: 768px) {
+    .service-modal-overlay {
+      padding: var(--spacing-md);
+    }
+    
+    .service-modal-content {
+      max-height: 85vh;
+    }
+    
+    .service-modal-body {
+      padding: var(--spacing-lg);
+    }
+    
+    .service-modal-body h1 {
+      font-size: 1.8rem;
+    }
+    
+    .modal-actions {
+      flex-direction: column;
+    }
+    
+    .modal-service-icon {
+      width: 60px;
+      height: 60px;
+      font-size: 1.5rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .service-modal-overlay {
+      padding: var(--spacing-sm);
+    }
+    
+    .service-modal-body {
+      padding: var(--spacing-md);
+    }
+    
+    .service-modal-body h1 {
+      font-size: 1.5rem;
+    }
+  }
+  
+  body.modal-open {
+    overflow: hidden;
+  }

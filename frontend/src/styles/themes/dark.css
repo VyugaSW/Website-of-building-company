@@ -1,0 +1,18 @@
+[data-theme="dark"] {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --bg-accent: #404040;
+    
+    --text-primary: #ffffff;
+    --text-secondary: #b0b0b0;
+    --text-accent: #d0d0d0;
+    
+    --border-color: #404040;
+    --shadow: 0 2px 4px rgba(0,0,0,0.3);
+    
+    --primary: #5d8aa8;        
+    --primary-hover: #4a7a99;  
+    --success: #6a9d6a;        
+    --warning: #c9a843;        
+    --danger: #b56565;         
+}

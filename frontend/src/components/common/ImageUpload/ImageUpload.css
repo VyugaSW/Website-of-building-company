@@ -1,0 +1,183 @@
+  .image-upload {
+    width: 100%;
+  }
+
+  .image-preview {
+    margin-bottom: 1rem;
+  }
+
+  .preview-container {
+    position: relative;
+    display: inline-block;
+    max-width: 300px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    padding: 8px;
+    background: var(--bg-primary);
+  }
+
+  .preview-image {
+    max-width: 100%;
+    max-height: 200px;
+    border-radius: 4px;
+    display: block;
+  }
+
+  .preview-info {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--text-color);
+    text-align: center;
+  }
+
+  .remove-btn {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--danger);
+    color: var(--text-color);
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+  }
+
+  .remove-btn:hover {
+    background: var(--danger);
+    transform: scale(1.1);
+  }
+
+  .remove-btn:disabled {
+    background: var(--bg-secondary);
+    cursor: not-allowed;
+    transform: none;
+  }
+  .upload-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .upload-option {
+    display: flex;
+  }
+  
+  .file-input {
+    display: none;
+  }
+  
+  .upload-btn,
+  .url-btn {
+    padding: 0.5rem 1rem;
+    border: 2px dashed  var(--border-color);
+    border-radius: 6px;
+    background:  var(--bg-primary);
+    color:  var(--text-primary);
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s;
+    flex: 1;
+  }
+  
+  .upload-btn:hover,
+  .url-btn:hover {
+    border-color:  var(--border-color);
+    background: var(--bg-primary);
+  }
+  
+  .upload-btn:disabled,
+  .url-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  .url-input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+  }
+  
+  .url-input {
+    padding: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  .url-input:focus {
+    outline: none;
+    border-color:  var(--border-color);
+  }
+  
+  .url-input:disabled {
+    background: var(--bg-primary);
+  }
+  
+  .url-actions {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .submit-btn,
+  .cancel-btn {
+    padding: 0.25rem 0.75rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    flex: 1;
+  }
+  
+  .submit-btn {
+    background: var(--primary);
+    color: var(--text-primary);
+  }
+  
+  .submit-btn:hover:not(:disabled) {
+    background: #059669;
+  }
+  
+  .submit-btn:disabled {
+    background: var(--bg-secondary);
+    cursor: not-allowed;
+  }
+  
+  .cancel-btn {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+  }
+  
+  .cancel-btn:hover:not(:disabled) {
+    background: var(--bg-secondary);
+  }
+  
+  .uploading-indicator {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background: #f3f4f6;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  .spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid var( --bg-primary);
+    border-top: 2px solid var( --bg-accent);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
