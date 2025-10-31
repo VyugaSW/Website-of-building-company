@@ -1,7 +1,6 @@
 import React from 'react'
 import { Routes, Route, Navigate, Link, useLocation } from 'react-router-dom'
 import { useAuth } from '../../context/AuthContext'
-import { useLanguage } from '../../context/LanguageContext'
 import AdminDashBoard from './components/AdminDashBoard'
 import AboutManager from './components/AboutManager'
 import ContactRequests from './components/ContactRequests'
@@ -19,7 +18,6 @@ import './Admin.css'
 
 const Admin = () => {
   const { user, loading } = useAuth()
-  const { t } = useLanguage()
   const location = useLocation()
 
   if (loading) return <div className="loading">Loading...</div>
@@ -30,7 +28,7 @@ const Admin = () => {
     { path: '/admin/about', label: 'About Page'}, 
     { path: '/admin/contacts', label: t('admin.contacts')},
     { path: '/admin/news', label: 'News Management'},
-    { path: '/admin/settings', label: t('admin.settings')},
+    { path: '/admin/settings', label: 'Site settings'},
     { path: '/admin/projects', label: 'Projects Management'},
     { path: '/admin/services', label: 'Services Management'},
     { path: '/admin/clients', label: 'Clients Management'},

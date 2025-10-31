@@ -21,7 +21,6 @@ const Login = () => {
       ...formData,
       [e.target.name]: e.target.value
     })
-    // Очищаем ошибку при вводе
     if (error) setError('')
   }
 
@@ -30,7 +29,6 @@ const Login = () => {
     setLoading(true)
     setError('')
 
-    // Базовая валидация
     if (!formData.username.trim() || !formData.password.trim()) {
       setError(t('auth.required_fields'))
       setLoading(false)
@@ -41,7 +39,6 @@ const Login = () => {
       await login(formData.username, formData.password)
       navigate('/admin')
     } catch (err) {
-      // Показываем понятное сообщение об ошибке
       const errorMessage = err.response?.data?.message || t('auth.invalid_credentials')
       setError(errorMessage)
     } finally {
@@ -97,12 +94,6 @@ const Login = () => {
               {loading ? t('common.loading') : t('auth.login')}
             </button>
           </form>
-
-          <div className="login-info">
-            <p><strong>Demo credentials:</strong></p>
-            <p>Username: <code>admin</code></p>
-            <p>Password: <code>admin123</code></p>
-          </div>
         </div>
       </div>
     </div>

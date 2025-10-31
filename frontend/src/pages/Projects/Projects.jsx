@@ -1,12 +1,10 @@
 import React from 'react'
-import { useLanguage } from '../../context/LanguageContext'
 import { useApi } from '../../hooks/useApi'
 import { apiService } from '../../services/api'
 import { getImageUrl } from '../../utils/ImageUtils'
 import './Projects.css'
 
 const Projects = () => {
-  const { t } = useLanguage()
   const { data: projectsData, loading, error, refetch } = useApi(apiService.getProjects, {
     hero: { title: '', description: '' },
     projects: [],
@@ -43,7 +41,7 @@ const Projects = () => {
       <div className="container">
         {/* Hero Section */}
         <div className="page-header">
-          <h1>{projectsData.hero?.title || t('nav.projects')}</h1>
+          <h1>{projectsData.hero?.title}</h1>
           {projectsData.hero?.description && (
             <p>{projectsData.hero.description}</p>
           )}
